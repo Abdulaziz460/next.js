@@ -46,3 +46,4 @@ minimumReleaseAgeExclude:
   - react-server-dom-*
   - scheduler
   - turbo
+trustLockfile: true
